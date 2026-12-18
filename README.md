@@ -10,7 +10,7 @@
 
 ---
 
-## 📑 Project Deliverables & Academic Documentation
+## 📑 Project Deliverables & Academic documentation
 
 | Deliverable Document | Format | Description & Scope | File Link |
 | :--- | :---: | :--- | :--- |
